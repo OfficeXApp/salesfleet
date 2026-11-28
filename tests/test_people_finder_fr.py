@@ -7,9 +7,9 @@ in a « témoignage ». Every business and person here is fictional.
 
 import pytest
 
-from sellbird.agents.scout import Scout
-from sellbird.collectors import people
-from sellbird.collectors.profile import ProfileCollector, title_looks_like_role
+from salesfleet.agents.scout import Scout
+from salesfleet.collectors import people
+from salesfleet.collectors.profile import ProfileCollector, title_looks_like_role
 
 detect_people = ProfileCollector(state=None).detect_people
 
